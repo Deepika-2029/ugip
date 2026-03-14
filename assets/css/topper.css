@@ -1,0 +1,168 @@
+/* ===== G.P. NAINITAL – TOPPER LIST STYLES ===== */
+.topper-page-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.institute-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.institute-name {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #0a3144;
+  text-transform: uppercase;
+  line-height: 1.2;
+  text-shadow: 2px 2px 0 rgba(255,255,255,0.6);
+  margin-bottom: 0.3rem;
+  word-break: break-word;
+}
+
+.topper-subhead {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1e4a6b;
+  background: rgba(255,255,255,0.5);
+  display: inline-block;
+  padding: 0.4rem 2rem;
+  border-radius: 50px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 10px rgba(0,20,30,0.05);
+  border: 1px solid rgba(255,255,255,0.7);
+}
+
+/* Department grid – card layout */
+.department-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 28px;
+  margin-top: 20px;
+}
+
+/* Bootstrap se conflict na ho isliye .topper-card */
+.topper-card {
+  background: #ffffff;
+  border-radius: 26px;
+  padding: 1.6rem 1.3rem 1.8rem;
+  box-shadow: 0 12px 28px rgba(0, 25, 45, 0.08);
+  transition: all 0.25s ease;
+  border: 1px solid rgba(255,255,255,0.7);
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+}
+
+.topper-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 40px rgba(16, 60, 90, 0.12);
+  border-color: #cde3ed;
+}
+
+.branch-title {
+  font-size: 1.55rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 4px solid #c6dae7;
+  color: #0c3f57;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: -0.01em;
+}
+
+/* Table styling */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 14px;
+}
+
+.topper-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+  border-style: hidden;
+  font-weight: 450;
+}
+
+.topper-table th {
+  text-align: left;
+  padding: 0.85rem 0.5rem 0.7rem 0.5rem;
+  background: transparent;
+  color: #1b536b;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 3px solid #b8d2df;
+}
+
+.topper-table td {
+  padding: 0.7rem 0.5rem;
+  border-bottom: 1px solid #e9f0f5;
+  color: #1f3c4d;
+}
+
+.topper-table tbody tr:nth-child(even) {
+  background-color: #f9fdff;
+}
+
+.topper-table tbody tr:hover {
+  background: #e8f2fa;
+}
+
+/* Topper highlight (Rank 1) */
+.topper-table tbody tr:first-child {
+  background-color: #fffae6;
+  font-weight: 550;
+}
+
+.topper-table tbody tr:first-child td:first-child::before {
+  content: "🏅";
+  font-size: 0.85rem;
+  margin-right: 5px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.topper-table th:last-child,
+.topper-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  color: #0b4b6b;
+  padding-right: 0.8rem;
+}
+
+.topper-table td:last-child {
+  font-feature-settings: "tnum";
+}
+
+.topper-table th:first-child,
+.topper-table td:first-child {
+  width: 16%;
+  padding-left: 0.6rem;
+  color: #3b5c6e;
+  font-weight: 500;
+}
+
+.topper-table th:nth-child(2),
+.topper-table td:nth-child(2) {
+  padding-left: 0.4rem;
+  word-break: break-word;
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .topper-page-container { padding: 1.2rem 0.8rem; }
+  .institute-name { font-size: 2rem; }
+  .topper-subhead { font-size: 1.2rem; padding: 0.3rem 1rem; }
+  .department-grid { gap: 18px; }
+  .topper-card { padding: 1.3rem 0.9rem; }
+  .branch-title { font-size: 1.3rem; }
+}

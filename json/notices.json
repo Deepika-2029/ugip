@@ -1,0 +1,160 @@
+{
+  "notices": [
+    {
+      "id": 1,
+      "title": "Final Examination Schedule for Winter Semester 2023 - Important Update Regarding Venue Changes",
+      "date": "2026-2-05",
+      "category": "exam",
+      "publishedBy": "Examination Controller",
+      "documents": [
+        {
+          "name": "Complete Exam Timetable with Venue Details",
+          "type": "pdf",
+          "url": "final_exam_schedule_2023.pdf"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Annual Cultural Festival 'Spectra 2023' Official Announcement and Registration Details for All Events",
+      "date": "2023-12-04",
+      "category": "event",
+      "publishedBy": "Cultural Committee",
+      "documents": [
+        {
+          "name": "Festival Brochure & Complete Schedule",
+          "type": "pdf",
+          "url": "spectra_2023_brochure.pdf"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Important Notice: Semester Fee Payment Deadline Approaching for All Undergraduate and Postgraduate Students",
+      "date": "2023-12-03",
+      "category": "academic",
+      "publishedBy": "Accounts Department",
+      "documents": []
+    },
+    {
+      "id": 4,
+      "title": "Inter-University Sports Championship Team Selection Trials for Basketball, Football and Cricket",
+      "date": "2023-12-02",
+      "category": "sports",
+      "publishedBy": "Sports Authority",
+      "documents": [
+        {
+          "name": "Selection Criteria & Trial Schedule Document",
+          "type": "doc",
+          "url": "sports_selection_guidelines.doc"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Library Digital Resources Maintenance Schedule for December 2023 - Temporary Service Interruption Notice",
+      "date": "2023-12-01",
+      "category": "academic",
+      "publishedBy": "Central Library",
+      "documents": [
+        {
+          "name": "Maintenance Timeline and Alternative Resources",
+          "type": "doc",
+          "url": "library_maintenance_schedule.doc"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "AI & Machine Learning Workshop by Industry Experts from Google and Microsoft - Registration Open",
+      "date": "2023-11-30",
+      "category": "workshop",
+      "publishedBy": "Computer Science Department",
+      "documents": [
+        {
+          "name": "Workshop Details & Registration Form",
+          "type": "pdf",
+          "url": "ai_workshop_2023.pdf"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Merit Scholarship Applications Now Open for Academic Year 2023-2024 - Eligibility Criteria and Submission Guidelines",
+      "date": "2023-11-29",
+      "category": "scholarship",
+      "publishedBy": "Financial Aid Office",
+      "documents": [
+        {
+          "name": "Scholarship Application Form and Guidelines",
+          "type": "docx",
+          "url": "scholarship_application_form.docx"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Revised Hostel Rules and Regulations 2023 - Important Updates Regarding Curfew Timings and Visitor Policies",
+      "date": "2023-11-28",
+      "category": "hostel",
+      "publishedBy": "Hostel Administration",
+      "documents": [
+        {
+          "name": "Updated Hostel Rules Document",
+          "type": "pdf",
+          "url": "hostel_rules_2023.pdf"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "National Conference on Research in Computer Science - Call for Papers and Participation Details",
+      "date": "2023-11-27",
+      "category": "research",
+      "publishedBy": "Research & Development Cell",
+      "documents": [
+        {
+          "name": "Conference Brochure and Submission Guidelines",
+          "type": "pdf",
+          "url": "nccs_2023_brochure.pdf"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Career Fair 2023: Top Company Registrations and Placement Opportunities for Final Year Students",
+      "date": "2023-11-26",
+      "category": "placement",
+      "publishedBy": "Training & Placement Cell",
+      "documents": []
+    },
+    {
+      "id": 11,
+      "title": "Diwali Holiday Schedule for Hostel Students - Special Arrangements and Safety Guidelines",
+      "date": "2023-11-25",
+      "category": "holiday",
+      "publishedBy": "Dean of Students",
+      "documents": [
+        {
+          "name": "Holiday Schedule and Guidelines PDF",
+          "type": "pdf",
+          "url": "diwali_holiday_schedule.pdf"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "New Online Learning Platform Launched - Access to Digital Resources and E-Learning Modules",
+      "date": "2026-02-10",
+      "category": "academic",
+      "publishedBy": "E-Learning Center",
+      "documents": [
+        {
+          "name": "Platform User Guide and Access Instructions",
+          "type": "pdf",
+          "url": "elearning_platform_guide.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+/* HERO */
+.academic-hero{
+height:50vh;
+background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+url("../images/clg pic.jpg") center/cover no-repeat;
+color:white;
+animation:heroZoom 12s infinite alternate;
+}
+
+.hero-title{
+font-size:3rem;
+font-weight:700;
+animation:fadeDown 1s ease;
+}
+
+.hero-sub{
+opacity:0.9;
+animation:fadeUp 1s ease;
+}
+
+/* CONTENT */
+.academic-content{
+background:#f4f7fb;
+}
+
+.content-box{
+background:white;
+padding:50px;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,0,0,0.08);
+line-height:1.8;
+font-size:1.05rem;
+}
+
+.section-title{
+font-weight:700;
+margin-bottom:25px;
+}
+
+.title-line{
+display:block;
+width:90px;
+height:4px;
+background:#0d6efd;
+margin:10px auto 25px;
+border-radius:10px;
+animation:lineGrow 1s ease;
+}
+
+/* ANIMATIONS */
+.animate-fade{
+opacity:0;
+transform:translateY(40px);
+animation:fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp{
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeDown{
+from{opacity:0; transform:translateY(-30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes heroZoom{
+from{background-size:100%;}
+to{background-size:110%;}
+}
+
+@keyframes lineGrow{
+from{width:0;}
+to{width:90px;}
+}

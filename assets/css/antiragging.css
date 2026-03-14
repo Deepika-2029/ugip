@@ -1,0 +1,135 @@
+/* HERO */
+.anti-hero{
+    height:55vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url('../images/clg pic.jpg') center/cover no-repeat;
+    color:white;
+}
+/* Anti-Ragging Committee Section - Space Fix */
+.anti-committee {
+    padding-top: 0 !important;  /* ऊपर का padding हटाएं */
+    margin-top: 0 !important;    /* ऊपर का margin हटाएं */
+}
+
+.anti-committee .container {
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.anti-committee .text-center.mb-5 {
+    margin-bottom: 20px !important;  /* ज्यादा space को कम करें */
+    padding-top: 0;
+}
+
+.anti-committee .section-title {
+    margin-bottom: 10px !important;  /* title के नीचे का space कम करें */
+}
+
+.anti-committee .text-muted {
+    margin-bottom: 15px !important;  /* description के नीचे का space कम करें */
+}
+
+/* Table Container Fix */
+.anti-committee .table-responsive {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* Committee Table Fix */
+.committee-table {
+    margin-top: 0 !important;
+}
+
+.hero-title{
+    font-size:3rem;
+    font-weight:700;
+}
+
+/* MAIN */
+.anti-main{
+    background:#f6f8fb;
+}
+
+.policy-card{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:45px 30px;
+    border-radius:18px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+/* CARDS - AOS के साथ काम करने के लिए */
+.anti-card{
+    background:white;
+    padding:35px 25px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.4s ease;
+    border:1px solid #e9ecef;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+    height: 100%;
+}
+
+.anti-card i{
+    font-size:42px;
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.anti-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* HELPLINE */
+.anti-helpline{
+    background:#0d6efd;
+    color:white;
+    padding:70px 20px;
+}
+
+.helpline-number{
+    font-size:1.4rem;
+    font-weight:600;
+    margin-top:10px;
+}
+
+/* COMMITTEE SECTION */
+.anti-committee{
+    background:#ffffff;
+}
+
+.committee-wrapper{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    overflow:hidden;
+}
+
+/* TABLE */
+.committee-table{
+    margin:0;
+}
+
+.committee-table thead{
+    background:#0d6efd;
+    color:white;
+    font-weight:600;
+}
+
+.committee-table th,
+.committee-table td{
+    padding:16px;
+}
+
+.committee-table tbody tr{
+    transition:0.3s ease;
+}
+
+.committee-table tbody tr:hover{
+    background:#f1f6ff;
+}
+

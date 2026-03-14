@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Annual Sports Festival 2024",
+      "description": "Join us for the biggest sports event of the year featuring football, basketball, athletics, and more. Three days of intense competition and celebration of sportsmanship. This event brings together students from all departments and promotes teamwork, leadership, and healthy competition.",
+      "short_description": "Three-day sports extravaganza with multiple competitions.",
+      "tag": "Sports",
+      "status": "upcoming",
+      "date": "2024-03-15",
+      "time": "09:00 AM - 06:00 PM",
+      "venue": "Main Sports Ground",
+      "organizer": "Sports Department",
+      "contact": "sports@college.edu",
+      "registration_link": "https://college.edu/register/sports-fest",
+      "main_image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&h=500&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=800&h=500&fit=crop"
+      ],
+      
+      "documents": [
+        {
+          "name": "Event Brochure",
+          "type": "pdf",
+          "size": "2.4 MB",
+          "url": "#"
+        },
+        {
+          "name": "Registration Form",
+          "type": "doc",
+          "size": "1.2 MB",
+          "url": "#"
+        }
+      ],
+      "is_featured": true,
+      "has_certificate": true,
+      "category": "sports",
+      "entry_fee": "Free",
+      "registration_deadline": "2024-03-10"
+    },
+    {
+      "id": 2,
+      "title": "Tech Hackathon 2024",
+      "description": "24-hour coding marathon where participants solve real-world problems through innovative technological solutions. Mentors from leading tech companies will provide guidance and feedback. Prizes include internships and cash awards.",
+      "short_description": "24-hour coding competition with real-world problem solving.",
+      "tag": "Workshop",
+      "status": "ongoing",
+      "date": "2024-03-10",
+      "time": "Ongoing - 24 Hours",
+      "venue": "Computer Science Dept",
+      "organizer": "Coding Club",
+      "contact": "hackathon@college.edu",
+      "registration_link": "#",
+      "main_image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=800&h=500&fit=crop"
+      ],
+      "documents": [
+        {
+          "name": "Problem Statements",
+          "type": "pdf",
+          "size": "1.8 MB",
+          "url": "#"
+        }
+      ],
+      "is_featured": true,
+      "has_certificate": true,
+      "category": "technical",
+      "entry_fee": "₹500 per team"
+    },
+    {
+      "id": 3,
+      "title": "Cultural Night 2024",
+      "description": "An evening of cultural extravaganza featuring performances from different states of India. The event showcases classical dance, folk music, drama, and fusion performances by talented students.",
+      "short_description": "Cultural celebration with dance, music, and drama performances.",
+      "tag": "Cultural",
+      "status": "completed",
+      "date": "2024-02-20",
+      "time": "07:00 PM - 11:00 PM",
+      "venue": "University Auditorium",
+      "organizer": "Cultural Committee",
+      "contact": "cultural@college.edu",
+      "registration_link": "#",
+      "main_image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=500&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=500&fit=crop"
+      ],
+      "documents": [],
+      "is_featured": false,
+      "has_certificate": false,
+      "category": "cultural",
+      "entry_fee": "Free"
+    },
+    {
+      "id": 4,
+      "title": "AI & Machine Learning Seminar",
+      "description": "Guest lecture by industry experts on the latest trends in Artificial Intelligence and Machine Learning applications. This seminar covers practical implementations and career opportunities.",
+      "short_description": "Expert seminar on AI and ML technologies.",
+      "tag": "Seminar",
+      "status": "upcoming",
+      "date": "2024-04-05",
+      "time": "02:00 PM - 04:00 PM",
+      "venue": "Seminar Hall A",
+      "organizer": "CS Department",
+      "contact": "csdept@college.edu",
+      "registration_link": "https://college.edu/register/ai-seminar",
+      "main_image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=500&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=500&fit=crop"
+      ],
+      "documents": [
+        {
+          "name": "Speaker Bio",
+          "type": "pdf",
+          "size": "1.5 MB",
+          "url": "#"
+        }
+      ],
+      "is_featured": true,
+      "has_certificate": true,
+      "category": "academic",
+      "entry_fee": "Free"
+    },
+    {
+      "id": 5,
+      "title": "Business Analytics Workshop",
+      "description": "Hands-on workshop on business analytics tools and techniques. Learn data visualization, predictive modeling, and decision-making strategies from industry experts.",
+      "short_description": "Hands-on workshop on business analytics tools.",
+      "tag": "Workshop",
+      "status": "upcoming",
+      "date": "2024-04-12",
+      "time": "10:00 AM - 04:00 PM",
+      "venue": "Business School Lab",
+      "organizer": "Management Department",
+      "contact": "management@college.edu",
+      "registration_link": "https://college.edu/register/analytics-workshop",
+      "main_image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop"
+      ],
+      "documents": [
+        {
+          "name": "Workshop Outline",
+          "type": "pdf",
+          "size": "1.2 MB",
+          "url": "#"
+        }
+      ],
+      "is_featured": false,
+      "has_certificate": true,
+      "category": "academic",
+      "entry_fee": "₹1000"
+    }
+  ],
+  "last_updated": "2024-03-08T10:30:00Z"
+}
